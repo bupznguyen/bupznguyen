@@ -1,4 +1,4 @@
-# Hi, I'm Bupz Nguyen
+# Hi, I'm Nguyen Phuoc Toan
 
 **AI Agent Builder | Creative Automation** — Ho Chi Minh City, Vietnam
 
