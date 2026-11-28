@@ -1,43 +1,87 @@
 # Hi, I'm Nguyen Phuoc Toan
 
-**AI Agent Builder | Creative Automation** — Ho Chi Minh City, Vietnam
+**AI Agent Builder · Creative Automation · Empirical Researcher** — Ho Chi Minh City, Vietnam
 
-I build AI systems that run real businesses: multi-agent content pipelines, AI video and image generation workflows, and automation that stays online 24/7.
+[![Web](https://img.shields.io/badge/Web-thienmenh.top-0F766E?style=flat-square)](https://thienmenh.top)
+[![Research Lab](https://img.shields.io/badge/Research-Thien%20Menh%20Lab-10243B?style=flat-square)](https://bupznguyen.github.io/tbl-lab/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--3328--1272-A6CE39?style=flat-square)](https://orcid.org/0009-0004-3328-1272)
+[![Kaggle](https://img.shields.io/badge/Kaggle-bupznguyen-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/bupznguyen)
+[![X](https://img.shields.io/badge/X-%40TheAITechRadar-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/TheAITechRadar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nguyen%20Phuoc%20Toan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bupz-nguyen-709050447/)
 
-## What I do
+I design and operate autonomous AI systems in production — multi-agent media pipelines, Windows GPU scheduling infrastructure, empirical security/statistical labs, and 24/7 community automation.
 
-- **AI content systems** — Pinterest, X and Threads channels run by coordinated AI agents: research, drafting, design, scheduling, analytics.
-- **AI media production** — Remotion motion-graphics pipelines, image/video generation workflows (SDXL, Real-ESRGAN, TTS, T2V models) feeding real publishing schedules.
-- **Automation & Bots** — approval hubs, community FAQ/XP bots, GPU schedulers, and monitoring systems connecting Telegram, Discord, Zalo, and the web.
-- **Voice data** — Vietnamese voice contributor for AI training projects (improv acting, emotion data).
+## What I Build
 
-## Kaggle
+- **AI Media & Creative Automation** — Remotion motion-graphics video pipelines, VieNeu-TTS voice synthesis, SDXL/Real-ESRGAN media workflows, and structured Veo prompting systems.
+- **Systems & Infrastructure** — Windows single-GPU VRAM lock guards (`nvidia-smi` + atomic lockfiles), Dockerized Telegram approval hubs, and Discord/Zalo community bots.
+- **Empirical & Quantitative Research** — reproducible mobile protocol schema-recovery pipelines, 64,649-day lunar calendar verification, and statistical randomness auditing labs.
+- **Vietnamese Cultural & AI Web Platforms** — operating [thienmenh.top](https://thienmenh.top) (650+ pages on Vietnamese astrology, calendar calculations, and AI workflows).
 
-Competing as **Bupz Nguyen** — currently in:
+---
 
-- **Name That LLM** (Featured, $50,000) — stylometry + token-probability ensembles
-- **Generalist Gaming Agent** (Research, $50,000) — real-time browser-game agents
-- **Pokémon PTCG AI Battle Challenge** — simulation agent, ladder rating 940+
-- **Credit Card Fraud** (Playground S6E11) — ensemble at 0.9516 ROC AUC public
+## Featured Projects
 
-Code from these runs lives in [kaggle-experiments](https://github.com/bupznguyen/kaggle-experiments).
+### AI Media & Creative Automation
 
-## Featured projects
+| Repository | What it does | Stack |
+| :--- | :--- | :--- |
+| [bds-video-generator](https://github.com/bupznguyen/bds-video-generator) | Automated Vietnamese 9:16 real-estate video pipeline with Esri satellite tiles & offline TTS | TypeScript · Remotion · Python |
+| [ai-video-prompt-lab](https://github.com/bupznguyen/ai-video-prompt-lab) | Multi-shot video prompting system with locked identity, timelines & QC gates | Prompt Engineering · Veo |
+| [pinterest-pin-toolkit](https://github.com/bupznguyen/pinterest-pin-toolkit) | Automated Pinterest channel toolkit with PIL headline overlays, SEO naming & API v5 OAuth | Python · Pillow · Pinterest API |
+| [muse-skill-packs-lite](https://github.com/bupznguyen/muse-skill-packs-lite) | Free lite previews of AI agent skill packs for content & visual consistency workflows | Markdown · AI Agents |
+| [muse-skills-kiem-tien](https://github.com/bupznguyen/muse-skills-kiem-tien) | Multi-platform Vietnamese AI agent skill pack for Shorts, Facebook, X & TikTok | AI Agents · Workflows |
 
-- [bds-video-generator](https://github.com/bupznguyen/bds-video-generator) — automated Vietnamese real-estate 9:16 short-video pipeline using Remotion Motion Graphics 2.0, Esri satellite tiles & offline VieNeu-TTS.
-- [win-gpu-queue](https://github.com/bupznguyen/win-gpu-queue) — zero-dependency Windows single-GPU lock & live `nvidia-smi` VRAM guard preventing CUDA OOM across multi-agent workloads.
-- [tuvi-engine-vn](https://github.com/bupznguyen/tuvi-engine-vn) — Vietnamese UTC+7 lunar calendar core (1924–2100) and non-invasive `iztro` adapter with 64,649-day roundtrip verification.
-- [lottolab](https://github.com/bupznguyen/lottolab) — open-source statistical research & randomness auditing desktop lab (12 hypothesis tests, Monte Carlo envelopes, walk-forward falsification & exact EV).
-- [discord-community-sync](https://github.com/bupznguyen/discord-community-sync) — Discord AI community level/XP bot & automated web-to-Discord Forum article sync with deduplication.
-- [ai-video-prompt-lab](https://github.com/bupznguyen/ai-video-prompt-lab) — structured prompting system for AI video production with locked character identity & QC pass.
-- [pinterest-pin-toolkit](https://github.com/bupznguyen/pinterest-pin-toolkit) — production toolkit for automated Pinterest channels (PIL overlays, SEO filenames, API v5 OAuth helper).
-- [zalo-faq-bot](https://github.com/bupznguyen/zalo-faq-bot) & [tram-duyet-ai-telegram](https://github.com/bupznguyen/tram-duyet-ai-telegram) — automated Zalo FAQ bot and 24/7 Telegram media approval hub.
-- [mobile-protocol-tools](https://github.com/bupznguyen/mobile-protocol-tools) — reproducible pipeline for recovering protocol schemas from mobile clients via bundle analysis & runtime tracing.
-- [muse-skills-kiem-tien](https://github.com/bupznguyen/muse-skills-kiem-tien) — Vietnamese AI agent skill pack for running automated content workflows across YouTube Shorts, Facebook, X, and TikTok.
-- [thienmenh-top](https://github.com/bupznguyen/thienmenh-top) — live Vietnamese cultural & astrology platform ([thienmenh.top](https://thienmenh.top)) featuring 650+ pages and the Mẹo Vặt AI library.
+### Systems, Bots & Web Platforms
 
-## Find me
+| Repository | What it does | Stack |
+| :--- | :--- | :--- |
+| [win-gpu-queue](https://github.com/bupznguyen/win-gpu-queue) | Zero-dependency Windows single-GPU lockfile & `nvidia-smi` VRAM guard against CUDA OOM | Python · Windows · CUDA |
+| [discord-community-sync](https://github.com/bupznguyen/discord-community-sync) | Community level/XP bot & automated web-to-Discord Forum article sync with deduplication | Python · discord.py |
+| [zalo-faq-bot](https://github.com/bupznguyen/zalo-faq-bot) | Diacritics-insensitive Vietnamese FAQ bot with two-tier knowledge base for Zalo groups | Node.js · JavaScript |
+| [tram-duyet-ai-telegram](https://github.com/bupznguyen/tram-duyet-ai-telegram) | 24/7 Telegram AI approval hub for editorial review, media delivery & monitoring | Docker Compose · Caddy |
+| [thienmenh-top](https://github.com/bupznguyen/thienmenh-top) | Vietnamese astrology & AI knowledge platform live at [thienmenh.top](https://thienmenh.top) (650+ pages) | HTML · CSS · JS · Cloudflare Pages |
 
-- Kaggle: [kaggle.com/bupznguyen](https://www.kaggle.com/bupznguyen)
-- LinkedIn: [linkedin.com/in/bupz-nguyen-709050447](https://www.linkedin.com/in/bupz-nguyen-709050447/)
-- Web: [thienmenh.top](https://thienmenh.top)
+### Research, Security & Quantitative Labs
+
+| Repository | What it does | Stack |
+| :--- | :--- | :--- |
+| [mobile-protocol-tools](https://github.com/bupznguyen/mobile-protocol-tools) | Reproducible pipeline for closed-source mobile protocol schema recovery & differential tracing | Python · Static/Runtime Analysis |
+| [tbl-lab](https://github.com/bupznguyen/tbl-lab) | **Thien Menh Research** landing page & open artefact index ([live](https://bupznguyen.github.io/tbl-lab/)) | GitHub Pages · Open Science |
+| [lottolab](https://github.com/bupznguyen/lottolab) | Statistical research & randomness auditing desktop lab (12 tests, Monte Carlo, walk-forward) | Python · Cryptography |
+| [tuvi-engine-vn](https://github.com/bupznguyen/tuvi-engine-vn) | Vietnamese UTC+7 lunar calendar core (1924–2100) & `iztro` adapter (64,649-day roundtrip) | JavaScript · Node.js |
+| [kaggle-experiments](https://github.com/bupznguyen/kaggle-experiments) | Kaggle baselines & GPU batch pipelines (LightGBM, Real-ESRGAN, SDXL) | Python · PyTorch · LightGBM |
+
+---
+
+## Research & Open Preprints
+
+**Thien Menh Research** is an independent empirical research initiative investigating client–server trust boundaries in mobile software.
+
+- Lab portal: [bupznguyen.github.io/tbl-lab](https://bupznguyen.github.io/tbl-lab/)
+- Open Preprint (Zenodo DOI): [10.5281/zenodo.24547410](https://doi.org/10.5281/zenodo.24547410)
+- Companion Code & Corpora: [mobile-protocol-tools](https://github.com/bupznguyen/mobile-protocol-tools)
+- ORCID: [0009-0004-3328-1272](https://orcid.org/0009-0004-3328-1272)
+
+## Kaggle Competitions
+
+Competing as **[Bupz Nguyen](https://www.kaggle.com/bupznguyen)**:
+
+| Competition | Tier / Prize | Focus |
+| :--- | :--- | :--- |
+| **Name That LLM** | Featured ($50,000) | Stylometry & token-probability ensembles |
+| **Generalist Gaming Agent** | Research ($50,000) | Real-time browser-game autonomous agents |
+| **Pokémon PTCG AI Battle Challenge** | Simulation | Game-tree simulation agent (940+ ladder rating) |
+| **Credit Card Fraud (Playground S6E11)** | Playground | Ensembles reaching 0.9516 ROC AUC public |
+
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
