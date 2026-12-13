@@ -1,6 +1,6 @@
 # Hi, I'm Nguyen Phuoc Toan
 
-**AI Agent Builder · Creative Automation · Empirical Researcher** — Ho Chi Minh City, Vietnam
+**AI Agent Builder · Open-Source Agent Skills · Empirical Researcher** — Ho Chi Minh City, Vietnam
 
 [![Web](https://img.shields.io/badge/Web-thienmenh.top-0F766E?style=flat-square)](https://thienmenh.top)
 [![Research Lab](https://img.shields.io/badge/Research-Thien%20Menh%20Lab-10243B?style=flat-square)](https://bupznguyen.github.io/tbl-lab/)
@@ -9,10 +9,11 @@
 [![X](https://img.shields.io/badge/X-%40TheAITechRadar-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/TheAITechRadar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nguyen%20Phuoc%20Toan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bupz-nguyen-709050447/)
 
-I design and operate autonomous AI systems in production — multi-agent media pipelines, Windows GPU scheduling infrastructure, empirical security/statistical labs, and 24/7 community automation.
+I design and operate autonomous AI systems in production — open-source coding agent skills, multi-agent media pipelines, Windows GPU scheduling infrastructure, empirical security/statistical labs, and 24/7 community automation.
 
 ## What I Build
 
+- **AI Agent Skills & Engineering Discipline** — Karpathy-inspired rulesets and global Agent Skills for Gemini CLI, Antigravity IDE, Muse, and stateless LLM code-review APIs.
 - **AI Media & Creative Automation** — Remotion motion-graphics video pipelines, VieNeu-TTS voice synthesis, SDXL/Real-ESRGAN media workflows, and structured Veo prompting systems.
 - **Systems & Infrastructure** — Windows single-GPU VRAM lock guards (`nvidia-smi` + atomic lockfiles), Dockerized Telegram approval hubs, and Discord/Zalo community bots.
 - **Empirical & Quantitative Research** — reproducible mobile protocol schema-recovery pipelines, 64,649-day lunar calendar verification, and statistical randomness auditing labs.
@@ -22,6 +23,15 @@ I design and operate autonomous AI systems in production — multi-agent media p
 
 ## Featured Projects
 
+### AI Agent Skills & Engineering Discipline
+
+| Repository | What it does | Stack |
+| :--- | :--- | :--- |
+| [karpathy-gemini-skills](https://github.com/bupznguyen/karpathy-gemini-skills) | Karpathy-inspired `GEMINI.md` rules, Antigravity Agent Skill & compact API review discipline | Gemini CLI · Antigravity · Markdown |
+| [karpathy-muse-skills](https://github.com/bupznguyen/karpathy-muse-skills) | Karpathy-inspired coding guidelines & Agent Skill tailored for Muse personal AI agent | Muse · Agent Skills · Markdown |
+| [muse-skill-packs-lite](https://github.com/bupznguyen/muse-skill-packs-lite) | Free lite previews of AI agent skill packs for content & visual consistency workflows | Markdown · AI Agents |
+| [muse-skills-kiem-tien](https://github.com/bupznguyen/muse-skills-kiem-tien) | Multi-platform Vietnamese AI agent skill pack for Shorts, Facebook, X & TikTok | AI Agents · Workflows |
+
 ### AI Media & Creative Automation
 
 | Repository | What it does | Stack |
@@ -29,8 +39,6 @@ I design and operate autonomous AI systems in production — multi-agent media p
 | [bds-video-generator](https://github.com/bupznguyen/bds-video-generator) | Automated Vietnamese 9:16 real-estate video pipeline with Esri satellite tiles & offline TTS | TypeScript · Remotion · Python |
 | [ai-video-prompt-lab](https://github.com/bupznguyen/ai-video-prompt-lab) | Multi-shot video prompting system with locked identity, timelines & QC gates | Prompt Engineering · Veo |
 | [pinterest-pin-toolkit](https://github.com/bupznguyen/pinterest-pin-toolkit) | Automated Pinterest channel toolkit with PIL headline overlays, SEO naming & API v5 OAuth | Python · Pillow · Pinterest API |
-| [muse-skill-packs-lite](https://github.com/bupznguyen/muse-skill-packs-lite) | Free lite previews of AI agent skill packs for content & visual consistency workflows | Markdown · AI Agents |
-| [muse-skills-kiem-tien](https://github.com/bupznguyen/muse-skills-kiem-tien) | Multi-platform Vietnamese AI agent skill pack for Shorts, Facebook, X & TikTok | AI Agents · Workflows |
 
 ### Systems, Bots & Web Platforms
 
@@ -79,6 +87,8 @@ Competing as **[Bupz Nguyen](https://www.kaggle.com/bupznguyen)**:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=flat-square)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
