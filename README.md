@@ -1,27 +1,57 @@
 # Hi, I'm Nguyen Phuoc Toan
 
-**AI Agent Builder · Open-Source Agent Skills · Empirical Researcher** — Ho Chi Minh City, Vietnam
+**AI Agent Builder · Open-Source Agent Skills · Empirical Researcher** · Ho Chi Minh City, Vietnam
 
 [![Web](https://img.shields.io/badge/Web-thienmenh.top-0F766E?style=flat-square)](https://thienmenh.top)
+[![English Edition](https://img.shields.io/badge/English-thienmenh.top%2Fen-1D4ED8?style=flat-square)](https://thienmenh.top/en/)
+[![Chrome Extension](https://img.shields.io/badge/Chrome-Thien%20Menh%20Studio-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/thi%C3%AAn-m%E1%BB%87nh-studio/abcoollopblbljdiamdaoinhfhoacbgk)
+[![Portfolio](https://img.shields.io/badge/Portfolio-bupznguyen.github.io-111827?style=flat-square)](https://bupznguyen.github.io/)
 [![Research Lab](https://img.shields.io/badge/Research-Thien%20Menh%20Lab-10243B?style=flat-square)](https://bupznguyen.github.io/tbl-lab/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--3328--1272-A6CE39?style=flat-square)](https://orcid.org/0009-0004-3328-1272)
 [![Kaggle](https://img.shields.io/badge/Kaggle-bupznguyen-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/bupznguyen)
 [![X](https://img.shields.io/badge/X-%40TheAITechRadar-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/TheAITechRadar)
+[![Threads](https://img.shields.io/badge/Threads-%40ai.income.builder-000000?style=flat-square&logo=threads&logoColor=white)](https://www.threads.com/@ai.income.builder)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nguyen%20Phuoc%20Toan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bupz-nguyen-709050447/)
 
-I design and operate autonomous AI systems in production — open-source coding agent skills, multi-agent media pipelines, Windows GPU scheduling infrastructure, empirical security/statistical labs, and 24/7 community automation.
-
-## What I Build
-
-- **AI Agent Skills & Engineering Discipline** — Karpathy-inspired rulesets and global Agent Skills for Gemini CLI, Antigravity IDE, Muse, and stateless LLM code-review APIs.
-- **AI Media & Creative Automation** — Remotion motion-graphics video pipelines, VieNeu-TTS voice synthesis, SDXL/Real-ESRGAN media workflows, and structured Veo prompting systems.
-- **Systems & Infrastructure** — Windows single-GPU VRAM lock guards (`nvidia-smi` + atomic lockfiles), Dockerized Telegram approval hubs, and Discord/Zalo community bots.
-- **Empirical & Quantitative Research** — reproducible mobile protocol schema-recovery pipelines, 64,649-day lunar calendar verification, and statistical randomness auditing labs.
-- **Vietnamese Cultural & AI Web Platforms** — operating [thienmenh.top](https://thienmenh.top) (650+ pages on Vietnamese astrology, calendar calculations, and AI workflows).
+I design and operate autonomous AI systems and privacy-first web platforms in production: open-source coding agent skills, multi-agent media pipelines, Windows GPU scheduling infrastructure, empirical security/statistical labs, and high-speed offline-capable web apps.
 
 ---
 
-## Featured Projects
+## Featured Flagship Product: Thiên Mệnh (`thienmenh.top`)
+
+Free, privacy-first Vietnamese and English platform (**1,300+ static & interactive pages**) for Eastern astrology, Lunar Calendar, Tarot, I Ching, Bat Trach Feng Shui, Pythagorean Numerology, and daily Vietnamese AI news. All calculations run **100% client-side** in the browser with offline PWA support, zero paywalls, self-hosted fonts, and optional Google or AES-256-GCM encrypted cloud sync.
+
+- **Vietnamese Web App:** [https://thienmenh.top/](https://thienmenh.top/) (Tu Vi 12 palaces, UTC+7 Lunar Calendar, 60-year 2027 Ding Wei guides, 78-card Tarot, 64-hexagram I Ching, 360° Feng Shui compass)
+- **English Edition:** [https://thienmenh.top/en/](https://thienmenh.top/en/)
+- **AI News & 350+ Prompts:** [https://thienmenh.top/tin-tuc-ai/](https://thienmenh.top/tin-tuc-ai/) · [https://thienmenh.top/meo-vat-ai/](https://thienmenh.top/meo-vat-ai/)
+- **Android & iOS Offline App:** [https://thienmenh.top/tai-app/](https://thienmenh.top/tai-app/)
+- **Chrome Extension:** [Thiên Mệnh Studio on Chrome Web Store](https://chromewebstore.google.com/detail/thi%C3%AAn-m%E1%BB%87nh-studio/abcoollopblbljdiamdaoinhfhoacbgk)
+- **AI & Search Agent Reference:** [https://thienmenh.top/llms.txt](https://thienmenh.top/llms.txt) · [https://thienmenh.top/llms-full.txt](https://thienmenh.top/llms-full.txt)
+
+---
+
+## What I Build
+
+- **Vietnamese Cultural & AI Web Platforms:** Operating [thienmenh.top](https://thienmenh.top) (1,300+ pages, offline PWA, 350+ Vietnamese AI news & prompt articles, bilingual VN/EN, and open RSS/JSON feeds).
+- **AI Agent Skills & Engineering Discipline:** Karpathy-inspired rulesets and global Agent Skills for Gemini CLI, Antigravity IDE, Muse, and stateless LLM code-review APIs.
+- **AI Media & Creative Automation:** Remotion motion-graphics video pipelines, VieNeu-TTS voice synthesis, SDXL/Real-ESRGAN media workflows, and structured Veo prompting systems.
+- **Systems & Infrastructure:** Windows single-GPU VRAM lock guards (`nvidia-smi` + atomic lockfiles), Dockerized Telegram approval hubs, and Discord/Zalo community bots.
+- **Empirical & Quantitative Research:** Reproducible mobile protocol schema-recovery pipelines, 64,649-day UTC+7 lunar calendar verification, and statistical randomness auditing labs.
+
+---
+
+## Featured Repositories
+
+### Web Platforms, Systems & Bots
+
+| Repository | What it does | Stack |
+| :--- | :--- | :--- |
+| [thienmenh-top](https://github.com/bupznguyen/thienmenh-top) | Flagship Eastern astrology, Lunar Calendar, Tarot, I Ching & AI knowledge platform live at [thienmenh.top](https://thienmenh.top) (1,300+ pages, VN + EN) | HTML · CSS · JS · Cloudflare Pages · PWA |
+| [tuvi-engine-vn](https://github.com/bupznguyen/tuvi-engine-vn) | Vietnamese UTC+7 lunar calendar core (1924 to 2100) & non-invasive `iztro` adapter with 64,649-day roundtrip verification | JavaScript · Node.js |
+| [win-gpu-queue](https://github.com/bupznguyen/win-gpu-queue) | Zero-dependency Windows single-GPU lockfile & `nvidia-smi` VRAM guard against CUDA OOM | Python · Windows · CUDA |
+| [discord-community-sync](https://github.com/bupznguyen/discord-community-sync) | Community level/XP bot & automated web-to-Discord Forum article sync with deduplication | Python · discord.py |
+| [zalo-faq-bot](https://github.com/bupznguyen/zalo-faq-bot) | Diacritics-insensitive Vietnamese FAQ bot with two-tier knowledge base for Zalo groups | Node.js · JavaScript |
+| [tram-duyet-ai-telegram](https://github.com/bupznguyen/tram-duyet-ai-telegram) | 24/7 Telegram AI approval hub for editorial review, media delivery & monitoring | Docker Compose · Caddy |
 
 ### AI Agent Skills & Engineering Discipline
 
@@ -40,16 +70,6 @@ I design and operate autonomous AI systems in production — open-source coding 
 | [ai-video-prompt-lab](https://github.com/bupznguyen/ai-video-prompt-lab) | Multi-shot video prompting system with locked identity, timelines & QC gates | Prompt Engineering · Veo |
 | [pinterest-pin-toolkit](https://github.com/bupznguyen/pinterest-pin-toolkit) | Automated Pinterest channel toolkit with PIL headline overlays, SEO naming & API v5 OAuth | Python · Pillow · Pinterest API |
 
-### Systems, Bots & Web Platforms
-
-| Repository | What it does | Stack |
-| :--- | :--- | :--- |
-| [win-gpu-queue](https://github.com/bupznguyen/win-gpu-queue) | Zero-dependency Windows single-GPU lockfile & `nvidia-smi` VRAM guard against CUDA OOM | Python · Windows · CUDA |
-| [discord-community-sync](https://github.com/bupznguyen/discord-community-sync) | Community level/XP bot & automated web-to-Discord Forum article sync with deduplication | Python · discord.py |
-| [zalo-faq-bot](https://github.com/bupznguyen/zalo-faq-bot) | Diacritics-insensitive Vietnamese FAQ bot with two-tier knowledge base for Zalo groups | Node.js · JavaScript |
-| [tram-duyet-ai-telegram](https://github.com/bupznguyen/tram-duyet-ai-telegram) | 24/7 Telegram AI approval hub for editorial review, media delivery & monitoring | Docker Compose · Caddy |
-| [thienmenh-top](https://github.com/bupznguyen/thienmenh-top) | Vietnamese astrology & AI knowledge platform live at [thienmenh.top](https://thienmenh.top) (650+ pages) | HTML · CSS · JS · Cloudflare Pages |
-
 ### Research, Security & Quantitative Labs
 
 | Repository | What it does | Stack |
@@ -57,14 +77,13 @@ I design and operate autonomous AI systems in production — open-source coding 
 | [mobile-protocol-tools](https://github.com/bupznguyen/mobile-protocol-tools) | Reproducible pipeline for closed-source mobile protocol schema recovery & differential tracing | Python · Static/Runtime Analysis |
 | [tbl-lab](https://github.com/bupznguyen/tbl-lab) | **Thien Menh Research** landing page & open artefact index ([live](https://bupznguyen.github.io/tbl-lab/)) | GitHub Pages · Open Science |
 | [lottolab](https://github.com/bupznguyen/lottolab) | Statistical research & randomness auditing desktop lab (12 tests, Monte Carlo, walk-forward) | Python · Cryptography |
-| [tuvi-engine-vn](https://github.com/bupznguyen/tuvi-engine-vn) | Vietnamese UTC+7 lunar calendar core (1924–2100) & `iztro` adapter (64,649-day roundtrip) | JavaScript · Node.js |
 | [kaggle-experiments](https://github.com/bupznguyen/kaggle-experiments) | Kaggle baselines & GPU batch pipelines (LightGBM, Real-ESRGAN, SDXL) | Python · PyTorch · LightGBM |
 
 ---
 
 ## Research & Open Preprints
 
-**Thien Menh Research** is an independent empirical research initiative investigating client–server trust boundaries in mobile software.
+**Thien Menh Research** is an independent empirical research initiative investigating client-server trust boundaries in mobile software.
 
 - Lab portal: [bupznguyen.github.io/tbl-lab](https://bupznguyen.github.io/tbl-lab/)
 - Open Preprint (Zenodo DOI): [10.5281/zenodo.24547410](https://doi.org/10.5281/zenodo.24547410)
@@ -95,13 +114,3 @@ Competing as **[Bupz Nguyen](https://www.kaggle.com/bupznguyen)**:
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
-
-## Featured Product: Thiên Mệnh (https://thienmenh.top)
-
-- Web App (Vietnamese): https://thienmenh.top/
-- English Edition: https://thienmenh.top/en/
-- Chrome Extension: Thiên Mệnh Studio
-- AI News & 350+ Prompts: https://thienmenh.top/tin-tuc-ai/ | https://thienmenh.top/meo-vat-ai/
-- LLMs Reference: https://thienmenh.top/llms.txt
-
-Free, privacy-first Vietnamese & English platform for Eastern astrology (Tu Vi 12 palaces, 60-year Sexagenary pillar, 2027 Ding Wei lookup), UTC+7 Lunar Calendar, 78-card Tarot, 64-hexagram I Ching, 360° Bat Trach Feng Shui compass, and Pythagorean Numerology, running 100% client-side with offline PWA support alongside daily Vietnamese AI news and prompt workflows.
