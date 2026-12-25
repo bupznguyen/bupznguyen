@@ -95,3 +95,13 @@ Competing as **[Bupz Nguyen](https://www.kaggle.com/bupznguyen)**:
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
+
+## Featured Product: Thiên Mệnh (https://thienmenh.top)
+
+- Web App (Vietnamese): https://thienmenh.top/
+- English Edition: https://thienmenh.top/en/
+- Chrome Extension: Thiên Mệnh Studio
+- AI News & 350+ Prompts: https://thienmenh.top/tin-tuc-ai/ | https://thienmenh.top/meo-vat-ai/
+- LLMs Reference: https://thienmenh.top/llms.txt
+
+Free, privacy-first Vietnamese & English platform for Eastern astrology (Tu Vi 12 palaces, 60-year Sexagenary pillar, 2027 Ding Wei lookup), UTC+7 Lunar Calendar, 78-card Tarot, 64-hexagram I Ching, 360° Bat Trach Feng Shui compass, and Pythagorean Numerology, running 100% client-side with offline PWA support alongside daily Vietnamese AI news and prompt workflows.
