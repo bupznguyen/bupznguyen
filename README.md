@@ -1,8 +1,8 @@
 # Hi, I'm Nguyen Phuoc Toan
 
-**AI Agent Builder · Open-Source Agent Skills · Empirical Researcher** · Ho Chi Minh City, Vietnam
+**Founder & Lead Engineer · Thien Menh Studio** · Ho Chi Minh City, Vietnam
 
-[![Web](https://img.shields.io/badge/Web-thienmenh.top-0F766E?style=flat-square)](https://thienmenh.top)
+[![Website](https://img.shields.io/badge/Website-thienmenhstudio.com-0F766E?style=flat-square)](https://thienmenhstudio.com)
 [![English Edition](https://img.shields.io/badge/English-thienmenh.top%2Fen-1D4ED8?style=flat-square)](https://thienmenh.top/en/)
 [![Chrome Extension](https://img.shields.io/badge/Chrome-Thien%20Menh%20Studio-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/thi%C3%AAn-m%E1%BB%87nh-studio/abcoollopblbljdiamdaoinhfhoacbgk)
 [![Portfolio](https://img.shields.io/badge/Portfolio-bupznguyen.github.io-111827?style=flat-square)](https://bupznguyen.github.io/)
@@ -13,7 +13,7 @@
 [![Threads](https://img.shields.io/badge/Threads-%40ai.income.builder-000000?style=flat-square&logo=threads&logoColor=white)](https://www.threads.com/@ai.income.builder)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nguyen%20Phuoc%20Toan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bupz-nguyen-709050447/)
 
-I design and operate autonomous AI systems and privacy-first web platforms in production: open-source coding agent skills, multi-agent media pipelines, Windows GPU scheduling infrastructure, empirical security/statistical labs, and high-speed offline-capable web apps.
+Founder & Lead Engineer at Thien Menh Studio (thienmenhstudio.com) and Thien Menh Research (TBL Lab) in Ho Chi Minh City. Building local-first browser tools (Chrome Manifest V3, SQLite WASM, OPFS, WebCodecs), open-source UTC+7 calendar engines (tuvi-engine-vn), and privacy-preserving Vietnamese AI systems.  **Website:** [https://thienmenhstudio.com](https://thienmenhstudio.com) · **Work email:** [contact@thienmenhstudio.com](mailto:contact@thienmenhstudio.com)
 
 ---
 
